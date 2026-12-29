@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: Disorder - Invites
+## Category: Disorder
+## Notes: Adds Ignore and polite replies to group invites and requests to join.
+## Version: 0.1.0
+## SavedVariables: Disorder_InvitesDB
+
+Text.lua
+Popup.lua
+Options.lua
